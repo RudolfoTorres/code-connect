@@ -17,6 +17,7 @@
     "preview:web": "pnpm --filter web preview",
     "start:api": "pnpm --filter api start",
     "start:api:prod": "pnpm --filter api start:prod",
+    "test:web": "pnpm --filter web test",
     "test:api": "pnpm --filter api test",
     "test:api:e2e": "pnpm --filter api test:e2e",
     "format:api": "pnpm --filter api format"
